@@ -1,6 +1,6 @@
 # Code Submission
 
-This repository contains the code for (1) generating counterfactual video pairs
+This repository contains the code for (1) generating video pairs
 using five video-generation models and (2) evaluating the generated videos with
 an LLM-based rubric (Gemini 2.0 Flash).
 
