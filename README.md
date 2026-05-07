@@ -1,8 +1,8 @@
 # Code Submission
 
-This repository contains the code for (1) generating video pairs
+This repository contains the code for (1) generating counterfactual video pairs
 using five video-generation models and (2) evaluating the generated videos with
-an LLM-based rubric (Gemini 2.0 Flash).
+an LLM-based rubric (Gemini 3.1 Pro) via Vertex AI.
 
 ---
 
@@ -17,7 +17,7 @@ Codesubmission/
 │   ├── videogen_veo.py           # Veo 3 Lite
 │   └── videogen_kling.py         # Kling 3.0
 ├── evaluation/
-│   ├── evaluate_cat1.py          # Category 1 evaluator
+│   ├── evaluate_cat1.py          # Category 1 evaluation rubric
 │   ├── evaluate_cat1_accel.py    # Category 1 (acceleration sub-type)
 │   ├── evaluate_cat1_brake.py    # Category 1 (braking sub-type)
 │   ├── evaluate_cat2_simple.py   # Category 2 (simple)
@@ -36,7 +36,9 @@ Codesubmission/
 │   ├── evaluate_cat12.py         # Category 12
 │   ├── evaluate_cat13.py         # Category 13
 │   ├── evaluate_cat14.py         # Category 14
-│   └── evaluate_cat15.py         # Category 15
+│   ├── evaluate_cat15.py         # Category 15
+│   ├── run_eval_ad.py            # Batch runner: AD categories (cat1–cat8)
+│   └── run_eval_robotic.py       # Batch runner: robotic categories (cat9–cat15)
 └── README.md
 ```
 
@@ -51,8 +53,12 @@ Codesubmission/
   ```
 - **pip packages** (evaluation):
   ```
-  pip install google-genai
+  pip install google-genai google-cloud-storage
   ```
+- **Google Cloud** setup (for evaluation batch runners):
+  - A GCP project with Vertex AI API enabled
+  - A GCS bucket for staging video uploads
+  - Application Default Credentials configured (`gcloud auth application-default login`)
 
 ---
 
@@ -122,67 +128,95 @@ with a variable number of prompts per row.
 
 ### Overview
 
-Each evaluation script sends video pairs to Gemini 2.0 Flash with a
-category-specific rubric prompt. The model returns structured JSON scores
-covering:
+Evaluation uses the **A-P-O-E** framework (Adherence, Process, Outcome,
+Environment) to score each generated video pair via Gemini 3.1 Pro on
+Vertex AI. Videos are uploaded to GCS, then sent to the model alongside
+category-specific system prompts extracted from the `evaluate_cat*.py` scripts.
 
-- **Adherence** — does each video match its generation prompt?
-- **Outcome** — is the causal difference between the pair physically plausible?
-- **Environment** — is environmental consistency maintained?
+### Evaluation Scripts
+
+The `evaluate_cat*.py` files each contain a `SYSTEM_PROMPT` with the
+category-specific rubric. They can be run individually (using the Gemini
+API directly) or in batch via the two runner scripts.
+
+### Batch Runners
+
+| Script | Categories | Description |
+|--------|-----------|-------------|
+| `run_eval_ad.py` | cat1–cat8 | Autonomous driving scenarios |
+| `run_eval_robotic.py` | cat9–cat15 | Robotic hand scenarios |
+
+Both runners iterate over all configured video-generation models, upload
+videos to GCS, call Vertex AI, and write per-model CSV results.
 
 ### Configuration
 
-Set the Gemini API key via environment variable:
+Set the following environment variables:
+
+```bash
+export VERTEX_PROJECT="your-gcp-project-id"
+export VERTEX_LOCATION="global"
+export GCS_BUCKET="your-gcs-bucket-name"
+```
+
+Or edit the defaults at the top of `run_eval_ad.py` / `run_eval_robotic.py`.
+
+For the individual `evaluate_cat*.py` scripts, set:
 
 ```bash
 export GEMINI_API_KEY="your-gemini-api-key"
 ```
 
-Or edit `GEMINI_API_KEY` at the top of each script.
-
 ### Expected Directory Structure
 
-Each evaluation script expects:
+The batch runners expect:
 
-- **Reference CSVs** in `evaluation/ReferenceDocs/` (e.g., `cat1.csv`,
-  `cat2.csv`, ..., `cat15.csv`) containing `id, prompt1, prompt2` columns.
-- **Generated videos** in a sibling directory `grokresult/<catN>/<id>/`
-  with filenames `<catN>_<id>_prompt1.mp4` and `<catN>_<id>_prompt2.mp4`.
+- **Prompt CSVs** in a sibling `modelinputs/prompts/` directory
+- **Evaluation rubric scripts** in `evaluation/evalutaionscripts/`
+- **Generated videos** in sibling model output directories:
 
 ```
-Codesubmission/
-├── evaluation/
-│   ├── ReferenceDocs/
-│   │   ├── cat1.csv
-│   │   └── ...
-│   └── results/           # auto-created; output CSVs go here
-└── grokresult/
-    ├── cat1/
-    │   ├── 1/
-    │   │   ├── cat1_1_prompt1.mp4
-    │   │   └── cat1_1_prompt2.mp4
-    │   └── ...
-    └── ...
+parent/
+├── modelinputs/prompts/        # prompt CSVs (cat1.csv, ad_cat1.csv, etc.)
+├── evalutaionscripts/          # evaluate_cat*.py with SYSTEM_PROMPT
+├── grokresults/                # video outputs per model
+├── seedance2results/
+├── klingresults/
+├── veoresults/
+├── ...
+└── evaluation/
+    ├── run_eval_ad.py
+    ├── run_eval_robotic.py
+    └── evaluation_results_new/ # auto-created; output CSVs per model
 ```
+
+Video files are located at:
+`<model>results/<subdir>/<scene_id>/prompt{1,2}.mp4`
 
 ### Usage
 
 ```bash
-export GEMINI_API_KEY="your-key"
-python evaluation/evaluate_cat1.py
-python evaluation/evaluate_cat2_simple.py
-# ... etc.
+# Run all models for AD categories
+python evaluation/run_eval_ad.py
+
+# Run specific models only
+python evaluation/run_eval_ad.py grok kling
+
+# Run all models for robotic categories
+python evaluation/run_eval_robotic.py
 ```
 
-Results are written to `evaluation/results/<catN>_eval_results.csv`.
+Results are written to `evaluation/evaluation_results_new/<model>/cat_N.csv`.
 
-Scripts are resume-safe: rows already present in the output CSV are skipped.
+All scripts are resume-safe: scenes already evaluated (without error) are
+skipped.
 
 ---
 
 ## Notes
 
 - All file paths in the scripts are relative (constructed via
-  `os.path.dirname(os.path.abspath(__file__))`). No hardcoded absolute paths.
-- API keys have been redacted. Replace `<REDACTED>` / `YOUR_API_KEY_HERE`
-  with valid credentials before running.
+  `pathlib.Path(__file__).parent` or `os.path.dirname(os.path.abspath(__file__))`).
+  No hardcoded absolute paths.
+- API keys and GCP project IDs have been redacted. Replace `<REDACTED>` /
+  `YOUR_API_KEY_HERE` with valid credentials before running.

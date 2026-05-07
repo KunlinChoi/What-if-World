@@ -9,7 +9,7 @@ except ImportError:
 
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "YOUR_API_KEY_HERE")
-GEMINI_MODEL   = "gemini-2.0-flash"
+GEMINI_MODEL   = "publishers/google/models/gemini-3.1-pro-preview"
 
 BASE_DIR  = os.path.dirname(os.path.abspath(__file__))
 CSV_FILE  = os.path.join(BASE_DIR, "..", "..", "modelinputs", "prompts", "cat3.csv")
