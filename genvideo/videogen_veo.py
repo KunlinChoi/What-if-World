@@ -13,7 +13,7 @@ CREATE_URL     = "https://api.kie.ai/api/v1/veo/generate"
 STATUS_URL     = "https://api.kie.ai/api/v1/veo/record-info"
 LITTERBOX_URL  = "https://litterbox.catbox.moe/resources/internals/api.php"
 
-MODEL          = "veo3_lite"
+MODEL          = "<VEO_MODEL_ID>"
 RESOLUTION     = "720p"
 ASPECT_RATIO   = "16:9"
 SEEDS          = 10001
