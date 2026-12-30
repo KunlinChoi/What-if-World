@@ -1,6 +1,4 @@
-# What-If World
-
-**A Contrastive Reasoning Benchmark for Video World Models in Embodied Scenarios**
+# What-If World: **A Contrastive Reasoning Benchmark for Video World Models in Embodied Scenarios**
 
 **Accepted at ICLR 2027** · [arXiv:2605.27589](https://arxiv.org/abs/2605.27589) · [Dataset on Hugging Face](https://huggingface.co/datasets/Damian969/What-If-World) · [Leaderboard](#leaderboard)
 
