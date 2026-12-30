@@ -10,17 +10,17 @@ A video model can generate realistic footage of a car braking yet show nearly id
 
 We rank models by **paired APEO**, the average of four checks for adherence, physics, environment and outcome. Gemini 3.1 Pro evaluated each model over three runs. Scores pool all valid comparisons. Run SD measures how much the paired score varies across runs, in percentage points.
 
-| Rank | Model | Paired APEO (%) ↑ | Single (%) ↑ | Run SD (pp) | Scored comparisons |
-|---:|---|---:|---:|---:|---:|
-| 1 | Grok Imagine | **52.9** | 69.6 | 1.92 | 951 |
-| 2 | Veo 3.1 | **51.4** | 69.2 | 0.48 | 957 |
-| 3 | Seedance 2.0 | **44.2** | 70.1 | 2.04 | 957 |
-| 4 | Kling 3.0 | **40.4** | 64.1 | 1.54 | 951 |
-| 5 | Cosmos-Predict2-2B | **34.2** | 52.8 | 1.39 | 957 |
-| 6 | Seedance 1.5 | **30.0** | 49.4 | 2.33 | 957 |
-| 7 | Wan2.2-5B | **28.9** | 47.6 | 2.34 | 957 |
-| 8 | HunyuanVideo1.5-8.3B | **27.6** | 51.6 | 1.54 | 957 |
-| 9 | CogVideoX1.5-5B | **23.7** | 36.4 | 1.27 | 957 |
+| Rank | Model | Paired APEO (%) ↑ | Single (%) ↑ | Run SD (pp) |
+|---:|---|---:|---:|---:|
+| 1 | Grok Imagine | **52.9** | 69.6 | 1.92 |
+| 2 | Veo 3.1 | **51.4** | 69.2 | 0.48 |
+| 3 | Seedance 2.0 | **44.2** | 70.1 | 2.04 |
+| 4 | Kling 3.0 | **40.4** | 64.1 | 1.54 |
+| 5 | Cosmos-Predict2-2B | **34.2** | 52.8 | 1.39 |
+| 6 | Seedance 1.5 | **30.0** | 49.4 | 2.33 |
+| 7 | Wan2.2-5B | **28.9** | 47.6 | 2.34 |
+| 8 | HunyuanVideo1.5-8.3B | **27.6** | 51.6 | 1.54 |
+| 9 | CogVideoX1.5-5B | **23.7** | 36.4 | 1.27 |
 
 [Leaderboard CSV](reference/summary.csv) · [27 runs](reference/runs.csv) · [8,601 pair-level judgments](reference/decisions.csv) · [Pair metadata](reference/pairs.csv) · [Exclusions](reference/exclusions.csv) · [Metric definitions](#interpret-the-scores)
 
