@@ -1,0 +1,13 @@
+model,run,pair_id,reason,missing_a,missing_b
+kling,2,cat_10::15,unavailable_video,True,True
+kling,2,cat_11::7,unavailable_video,False,True
+kling,2,cat_11::13,unavailable_video,True,True
+kling,3,cat_10::15,unavailable_video,True,True
+kling,3,cat_11::7,unavailable_video,False,True
+kling,3,cat_11::13,unavailable_video,True,True
+grok,1,cat_6::9,fixed_paper_exclusion,False,False
+grok,1,cat_7::7,fixed_paper_exclusion,False,False
+grok,2,cat_6::9,fixed_paper_exclusion,False,False
+grok,2,cat_7::7,fixed_paper_exclusion,False,False
+grok,3,cat_6::9,fixed_paper_exclusion,False,False
+grok,3,cat_7::7,fixed_paper_exclusion,False,False

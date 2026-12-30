@@ -1,2 +1,14 @@
 __pycache__/
-*.pyc
+*.py[cod]
+.env*
+.venv/
+*.key
+*.pem
+*.mp4
+*credentials*.json
+*service-account*.json
+inputs/
+videos/
+scores/
+.cache/
+.DS_Store

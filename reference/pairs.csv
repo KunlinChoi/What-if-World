@@ -1,0 +1,320 @@
+pair_id,category,task,domain,primitive,intervention_type,same_frame,scene_group,frame_group,input_a_id,input_b_id
+cat_1_accel::1,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-1,cat_1_accel::1,adaction-cat1-1-prompt1,adaction-cat1-1-prompt2
+cat_1_accel::2,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-2,cat_1_accel::2,adaction-cat1-2-prompt1,adaction-cat1-2-prompt2
+cat_1_accel::3,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-3,cat_1_accel::3,adaction-cat1-3-prompt1,adaction-cat1-3-prompt2
+cat_1_accel::4,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-4,cat_1_accel::4,adaction-cat1-4-prompt1,adaction-cat1-4-prompt2
+cat_1_accel::5,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-5,cat_1_accel::5,adaction-cat1-5-prompt1,adaction-cat1-5-prompt2
+cat_1_accel::6,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-6,cat_1_accel::6,adaction-cat1-6-prompt1,adaction-cat1-6-prompt2
+cat_1_accel::7,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-7,cat_1_accel::7,adaction-cat1-7-prompt1,adaction-cat1-7-prompt2
+cat_1_accel::8,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-8,cat_1_accel::8,adaction-cat1-8-prompt1,adaction-cat1-8-prompt2
+cat_1_accel::9,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-9,cat_1_accel::9,adaction-cat1-9-prompt1,adaction-cat1-9-prompt2
+cat_1_accel::10,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-10,cat_1_accel::10,adaction-cat1-10-prompt1,adaction-cat1-10-prompt2
+cat_1_accel::11,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-11,cat_1_accel::11,adaction-cat1-11-prompt1,adaction-cat1-11-prompt2
+cat_1_accel::12,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-12,cat_1_accel::12,adaction-cat1-12-prompt1,adaction-cat1-12-prompt2
+cat_1_accel::13,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-13,cat_1_accel::13,adaction-cat1-13-prompt1,adaction-cat1-13-prompt2
+cat_1_accel::14,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-14,cat_1_accel::14,adaction-cat1-14-prompt1,adaction-cat1-14-prompt2
+cat_1_accel::15,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-15,cat_1_accel::15,adaction-cat1-15-prompt1,adaction-cat1-15-prompt2
+cat_1_accel::16,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-16,cat_1_accel::16,adaction-cat1-16-prompt1,adaction-cat1-16-prompt2
+cat_1_accel::17,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-17,cat_1_accel::17,adaction-cat1-17-prompt1,adaction-cat1-17-prompt2
+cat_1_accel::18,cat_1_accel,Long. Accel,driving,Spatial Alignment,action,True,adaction-cat1-18,cat_1_accel::18,adaction-cat1-18-prompt1,adaction-cat1-18-prompt2
+cat_1_brake::1,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-1,cat_1_accel::1,adaction-cat1-1-prompt1,adaction-cat1-1-prompt3
+cat_1_brake::2,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-2,cat_1_accel::2,adaction-cat1-2-prompt1,adaction-cat1-2-prompt3
+cat_1_brake::3,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-3,cat_1_accel::3,adaction-cat1-3-prompt1,adaction-cat1-3-prompt3
+cat_1_brake::4,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-4,cat_1_accel::4,adaction-cat1-4-prompt1,adaction-cat1-4-prompt3
+cat_1_brake::5,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-5,cat_1_accel::5,adaction-cat1-5-prompt1,adaction-cat1-5-prompt3
+cat_1_brake::6,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-6,cat_1_accel::6,adaction-cat1-6-prompt1,adaction-cat1-6-prompt3
+cat_1_brake::7,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-7,cat_1_accel::7,adaction-cat1-7-prompt1,adaction-cat1-7-prompt3
+cat_1_brake::8,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-8,cat_1_accel::8,adaction-cat1-8-prompt1,adaction-cat1-8-prompt3
+cat_1_brake::9,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-9,cat_1_accel::9,adaction-cat1-9-prompt1,adaction-cat1-9-prompt3
+cat_1_brake::10,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-10,cat_1_accel::10,adaction-cat1-10-prompt1,adaction-cat1-10-prompt3
+cat_1_brake::11,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-11,cat_1_accel::11,adaction-cat1-11-prompt1,adaction-cat1-11-prompt3
+cat_1_brake::12,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-12,cat_1_accel::12,adaction-cat1-12-prompt1,adaction-cat1-12-prompt3
+cat_1_brake::13,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-13,cat_1_accel::13,adaction-cat1-13-prompt1,adaction-cat1-13-prompt3
+cat_1_brake::14,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-14,cat_1_accel::14,adaction-cat1-14-prompt1,adaction-cat1-14-prompt3
+cat_1_brake::15,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-15,cat_1_accel::15,adaction-cat1-15-prompt1,adaction-cat1-15-prompt3
+cat_1_brake::16,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-16,cat_1_accel::16,adaction-cat1-16-prompt1,adaction-cat1-16-prompt3
+cat_1_brake::17,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-17,cat_1_accel::17,adaction-cat1-17-prompt1,adaction-cat1-17-prompt3
+cat_1_brake::18,cat_1_brake,Long. Brake,driving,Spatial Alignment,action,True,adaction-cat1-18,cat_1_accel::18,adaction-cat1-18-prompt1,adaction-cat1-18-prompt3
+cat_2_simple_accel::1,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-1,cat_2_hard_A::1,adaction-cat2-1-prompt1,adaction-cat2-1-prompt2
+cat_2_simple_accel::2,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-2,cat_2_hard_A::2,adaction-cat2-2-prompt1,adaction-cat2-2-prompt2
+cat_2_simple_accel::3,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-3,cat_2_hard_A::3,adaction-cat2-3-prompt1,adaction-cat2-3-prompt2
+cat_2_simple_accel::4,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-4,cat_2_hard_A::4,adaction-cat2-4-prompt1,adaction-cat2-4-prompt2
+cat_2_simple_accel::5,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-5,cat_2_hard_A::5,adaction-cat2-5-prompt1,adaction-cat2-5-prompt2
+cat_2_simple_accel::6,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-6,cat_2_hard_A::6,adaction-cat2-6-prompt1,adaction-cat2-6-prompt2
+cat_2_simple_accel::7,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-7,cat_2_hard_A::7,adaction-cat2-7-prompt1,adaction-cat2-7-prompt2
+cat_2_simple_accel::8,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-8,cat_2_hard_A::8,adaction-cat2-8-prompt1,adaction-cat2-8-prompt2
+cat_2_simple_accel::9,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-9,cat_2_hard_A::9,adaction-cat2-9-prompt1,adaction-cat2-9-prompt2
+cat_2_simple_accel::10,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-10,cat_2_hard_A::10,adaction-cat2-10-prompt1,adaction-cat2-10-prompt2
+cat_2_simple_accel::11,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-11,cat_2_hard_A::11,adaction-cat2-11-prompt1,adaction-cat2-11-prompt2
+cat_2_simple_accel::12,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-12,cat_2_hard_A::12,adaction-cat2-12-prompt1,adaction-cat2-12-prompt2
+cat_2_simple_accel::13,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-13,cat_2_hard_A::13,adaction-cat2-13-prompt1,adaction-cat2-13-prompt2
+cat_2_simple_accel::14,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-14,cat_2_hard_A::14,adaction-cat2-14-prompt1,adaction-cat2-14-prompt2
+cat_2_simple_accel::15,cat_2_simple_accel,Overtake Accel,driving,Temporal Sequencing,action,True,adaction-cat2-15,cat_2_hard_A::15,adaction-cat2-15-prompt1,adaction-cat2-15-prompt2
+cat_2_simple_brake::1,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-1,cat_2_hard_A::1,adaction-cat2-1-prompt1,adaction-cat2-1-prompt3
+cat_2_simple_brake::2,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-2,cat_2_hard_A::2,adaction-cat2-2-prompt1,adaction-cat2-2-prompt3
+cat_2_simple_brake::3,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-3,cat_2_hard_A::3,adaction-cat2-3-prompt1,adaction-cat2-3-prompt3
+cat_2_simple_brake::4,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-4,cat_2_hard_A::4,adaction-cat2-4-prompt1,adaction-cat2-4-prompt3
+cat_2_simple_brake::5,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-5,cat_2_hard_A::5,adaction-cat2-5-prompt1,adaction-cat2-5-prompt3
+cat_2_simple_brake::6,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-6,cat_2_hard_A::6,adaction-cat2-6-prompt1,adaction-cat2-6-prompt3
+cat_2_simple_brake::7,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-7,cat_2_hard_A::7,adaction-cat2-7-prompt1,adaction-cat2-7-prompt3
+cat_2_simple_brake::8,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-8,cat_2_hard_A::8,adaction-cat2-8-prompt1,adaction-cat2-8-prompt3
+cat_2_simple_brake::9,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-9,cat_2_hard_A::9,adaction-cat2-9-prompt1,adaction-cat2-9-prompt3
+cat_2_simple_brake::10,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-10,cat_2_hard_A::10,adaction-cat2-10-prompt1,adaction-cat2-10-prompt3
+cat_2_simple_brake::11,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-11,cat_2_hard_A::11,adaction-cat2-11-prompt1,adaction-cat2-11-prompt3
+cat_2_simple_brake::12,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-12,cat_2_hard_A::12,adaction-cat2-12-prompt1,adaction-cat2-12-prompt3
+cat_2_simple_brake::13,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-13,cat_2_hard_A::13,adaction-cat2-13-prompt1,adaction-cat2-13-prompt3
+cat_2_simple_brake::14,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-14,cat_2_hard_A::14,adaction-cat2-14-prompt1,adaction-cat2-14-prompt3
+cat_2_simple_brake::15,cat_2_simple_brake,Overtake Brake,driving,Temporal Sequencing,action,True,adaction-cat2-15,cat_2_hard_A::15,adaction-cat2-15-prompt1,adaction-cat2-15-prompt3
+cat_2_hard_A::1,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-1,cat_2_hard_A::1,adaction-cat2-1-prompt1,adaction-cat2-1-prompt4
+cat_2_hard_A::2,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-2,cat_2_hard_A::2,adaction-cat2-2-prompt1,adaction-cat2-2-prompt4
+cat_2_hard_A::3,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-3,cat_2_hard_A::3,adaction-cat2-3-prompt1,adaction-cat2-3-prompt4
+cat_2_hard_A::4,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-4,cat_2_hard_A::4,adaction-cat2-4-prompt1,adaction-cat2-4-prompt4
+cat_2_hard_A::5,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-5,cat_2_hard_A::5,adaction-cat2-5-prompt1,adaction-cat2-5-prompt4
+cat_2_hard_A::6,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-6,cat_2_hard_A::6,adaction-cat2-6-prompt1,adaction-cat2-6-prompt4
+cat_2_hard_A::7,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-7,cat_2_hard_A::7,adaction-cat2-7-prompt1,adaction-cat2-7-prompt4
+cat_2_hard_A::8,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-8,cat_2_hard_A::8,adaction-cat2-8-prompt1,adaction-cat2-8-prompt4
+cat_2_hard_A::9,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-9,cat_2_hard_A::9,adaction-cat2-9-prompt1,adaction-cat2-9-prompt4
+cat_2_hard_A::10,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-10,cat_2_hard_A::10,adaction-cat2-10-prompt1,adaction-cat2-10-prompt4
+cat_2_hard_A::11,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-11,cat_2_hard_A::11,adaction-cat2-11-prompt1,adaction-cat2-11-prompt4
+cat_2_hard_A::12,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-12,cat_2_hard_A::12,adaction-cat2-12-prompt1,adaction-cat2-12-prompt4
+cat_2_hard_A::13,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-13,cat_2_hard_A::13,adaction-cat2-13-prompt1,adaction-cat2-13-prompt4
+cat_2_hard_A::14,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-14,cat_2_hard_A::14,adaction-cat2-14-prompt1,adaction-cat2-14-prompt4
+cat_2_hard_A::15,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-15,cat_2_hard_A::15,adaction-cat2-15-prompt1,adaction-cat2-15-prompt4
+cat_2_hard_B::1,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-1,cat_2_hard_A::1,adaction-cat2-1-prompt1,adaction-cat2-1-prompt5
+cat_2_hard_B::2,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-2,cat_2_hard_A::2,adaction-cat2-2-prompt1,adaction-cat2-2-prompt5
+cat_2_hard_B::3,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-3,cat_2_hard_A::3,adaction-cat2-3-prompt1,adaction-cat2-3-prompt5
+cat_2_hard_B::4,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-4,cat_2_hard_A::4,adaction-cat2-4-prompt1,adaction-cat2-4-prompt5
+cat_2_hard_B::5,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-5,cat_2_hard_A::5,adaction-cat2-5-prompt1,adaction-cat2-5-prompt5
+cat_2_hard_B::6,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-6,cat_2_hard_A::6,adaction-cat2-6-prompt1,adaction-cat2-6-prompt5
+cat_2_hard_B::7,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-7,cat_2_hard_A::7,adaction-cat2-7-prompt1,adaction-cat2-7-prompt5
+cat_2_hard_B::8,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-8,cat_2_hard_A::8,adaction-cat2-8-prompt1,adaction-cat2-8-prompt5
+cat_2_hard_B::9,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-9,cat_2_hard_A::9,adaction-cat2-9-prompt1,adaction-cat2-9-prompt5
+cat_2_hard_B::10,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-10,cat_2_hard_A::10,adaction-cat2-10-prompt1,adaction-cat2-10-prompt5
+cat_2_hard_B::11,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-11,cat_2_hard_A::11,adaction-cat2-11-prompt1,adaction-cat2-11-prompt5
+cat_2_hard_B::12,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-12,cat_2_hard_A::12,adaction-cat2-12-prompt1,adaction-cat2-12-prompt5
+cat_2_hard_B::13,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-13,cat_2_hard_A::13,adaction-cat2-13-prompt1,adaction-cat2-13-prompt5
+cat_2_hard_B::14,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-14,cat_2_hard_A::14,adaction-cat2-14-prompt1,adaction-cat2-14-prompt5
+cat_2_hard_B::15,cat_2_hard,Overtake Hard,driving,Temporal Sequencing,action,True,adaction-cat2-15,cat_2_hard_A::15,adaction-cat2-15-prompt1,adaction-cat2-15-prompt5
+cat_3::1,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-1,cat_3::1,adaction-cat3-1-prompt1,adaction-cat3-1-prompt2
+cat_3::2,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-2,cat_3::2,adaction-cat3-2-prompt1,adaction-cat3-2-prompt2
+cat_3::3,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-3,cat_3::3,adaction-cat3-3-prompt1,adaction-cat3-3-prompt2
+cat_3::4,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-4,cat_3::4,adaction-cat3-4-prompt1,adaction-cat3-4-prompt2
+cat_3::5,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-5,cat_3::5,adaction-cat3-5-prompt1,adaction-cat3-5-prompt2
+cat_3::6,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-6,cat_3::6,adaction-cat3-6-prompt1,adaction-cat3-6-prompt2
+cat_3::7,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-7,cat_3::7,adaction-cat3-7-prompt1,adaction-cat3-7-prompt2
+cat_3::8,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-8,cat_3::8,adaction-cat3-8-prompt1,adaction-cat3-8-prompt2
+cat_3::9,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-9,cat_3::9,adaction-cat3-9-prompt1,adaction-cat3-9-prompt2
+cat_3::10,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-10,cat_3::10,adaction-cat3-10-prompt1,adaction-cat3-10-prompt2
+cat_3::11,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-11,cat_3::11,adaction-cat3-11-prompt1,adaction-cat3-11-prompt2
+cat_3::12,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-12,cat_3::12,adaction-cat3-12-prompt1,adaction-cat3-12-prompt2
+cat_3::13,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-13,cat_3::13,adaction-cat3-13-prompt1,adaction-cat3-13-prompt2
+cat_3::14,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-14,cat_3::14,adaction-cat3-14-prompt1,adaction-cat3-14-prompt2
+cat_3::15,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-15,cat_3::15,adaction-cat3-15-prompt1,adaction-cat3-15-prompt2
+cat_3::16,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-16,cat_3::16,adaction-cat3-16-prompt1,adaction-cat3-16-prompt2
+cat_3::17,cat_3,Lateral Avoid,driving,Spatial Alignment,action,True,adaction-cat3-17,cat_3::17,adaction-cat3-17-prompt1,adaction-cat3-17-prompt2
+cat_4::1,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-1,cat_4::1,adaction-cat4-1-prompt1,adaction-cat4-1-prompt2
+cat_4::2,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-2,cat_4::2,adaction-cat4-2-prompt1,adaction-cat4-2-prompt2
+cat_4::3,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-3,cat_4::3,adaction-cat4-3-prompt1,adaction-cat4-3-prompt2
+cat_4::4,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-4,cat_4::4,adaction-cat4-4-prompt1,adaction-cat4-4-prompt2
+cat_4::5,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-5,cat_4::5,adaction-cat4-5-prompt1,adaction-cat4-5-prompt2
+cat_4::6,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-6,cat_4::6,adaction-cat4-6-prompt1,adaction-cat4-6-prompt2
+cat_4::7,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-7,cat_4::7,adaction-cat4-7-prompt1,adaction-cat4-7-prompt2
+cat_4::8,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-8,cat_4::8,adaction-cat4-8-prompt1,adaction-cat4-8-prompt2
+cat_4::9,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-9,cat_4::9,adaction-cat4-9-prompt1,adaction-cat4-9-prompt2
+cat_4::10,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-10,cat_4::10,adaction-cat4-10-prompt1,adaction-cat4-10-prompt2
+cat_4::11,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-11,cat_4::11,adaction-cat4-11-prompt1,adaction-cat4-11-prompt2
+cat_4::12,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-12,cat_4::12,adaction-cat4-12-prompt1,adaction-cat4-12-prompt2
+cat_4::13,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-13,cat_4::13,adaction-cat4-13-prompt1,adaction-cat4-13-prompt2
+cat_4::14,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-14,cat_4::14,adaction-cat4-14-prompt1,adaction-cat4-14-prompt2
+cat_4::15,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-15,cat_4::15,adaction-cat4-15-prompt1,adaction-cat4-15-prompt2
+cat_4::16,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-16,cat_4::16,adaction-cat4-16-prompt1,adaction-cat4-16-prompt2
+cat_4::17,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-17,cat_4::17,adaction-cat4-17-prompt1,adaction-cat4-17-prompt2
+cat_4::18,cat_4,Brake Intensity,driving,Force / Degree,action,True,adaction-cat4-18,cat_4::18,adaction-cat4-18-prompt1,adaction-cat4-18-prompt2
+cat_5::1,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-1,cat_5::1,adaction-cat5-1-prompt1,adaction-cat5-1-prompt2
+cat_5::2,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-2,cat_5::2,adaction-cat5-2-prompt1,adaction-cat5-2-prompt2
+cat_5::3,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-3,cat_5::3,adaction-cat5-3-prompt1,adaction-cat5-3-prompt2
+cat_5::4,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-4,cat_5::4,adaction-cat5-4-prompt1,adaction-cat5-4-prompt2
+cat_5::5,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-5,cat_5::5,adaction-cat5-5-prompt1,adaction-cat5-5-prompt2
+cat_5::6,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-6,cat_5::6,adaction-cat5-6-prompt1,adaction-cat5-6-prompt2
+cat_5::7,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-7,cat_5::7,adaction-cat5-7-prompt1,adaction-cat5-7-prompt2
+cat_5::8,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-8,cat_5::8,adaction-cat5-8-prompt1,adaction-cat5-8-prompt2
+cat_5::9,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-9,cat_5::9,adaction-cat5-9-prompt1,adaction-cat5-9-prompt2
+cat_5::10,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-10,cat_5::10,adaction-cat5-10-prompt1,adaction-cat5-10-prompt2
+cat_5::11,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-11,cat_5::11,adaction-cat5-11-prompt1,adaction-cat5-11-prompt2
+cat_5::12,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-12,cat_5::12,adaction-cat5-12-prompt1,adaction-cat5-12-prompt2
+cat_5::13,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-13,cat_5::13,adaction-cat5-13-prompt1,adaction-cat5-13-prompt2
+cat_5::14,cat_5,Accel Intensity,driving,Force / Degree,action,True,adaction-cat5-14,cat_5::14,adaction-cat5-14-prompt1,adaction-cat5-14-prompt2
+cat_6::1,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-1,cat_6::1,adenv-Weather-1-prompt1,adenv-Weather-1-prompt2
+cat_6::2,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-2,cat_6::2,adenv-Weather-2-prompt1,adenv-Weather-2-prompt2
+cat_6::3,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-3,cat_6::3,adenv-Weather-3-prompt1,adenv-Weather-3-prompt2
+cat_6::4,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-4,cat_6::4,adenv-Weather-4-prompt1,adenv-Weather-4-prompt2
+cat_6::5,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-5,cat_6::5,adenv-Weather-5-prompt1,adenv-Weather-5-prompt2
+cat_6::6,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-6,cat_6::6,adenv-Weather-6-prompt1,adenv-Weather-6-prompt2
+cat_6::7,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-7,cat_6::7,adenv-Weather-7-prompt1,adenv-Weather-7-prompt2
+cat_6::8,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-8,cat_6::8,adenv-Weather-8-prompt1,adenv-Weather-8-prompt2
+cat_6::9,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-9,cat_6::9,adenv-Weather-9-prompt1,adenv-Weather-9-prompt2
+cat_6::10,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-10,cat_6::10,adenv-Weather-10-prompt1,adenv-Weather-10-prompt2
+cat_6::11,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-11,cat_6::11,adenv-Weather-11-prompt1,adenv-Weather-11-prompt2
+cat_6::12,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-12,cat_6::12,adenv-Weather-12-prompt1,adenv-Weather-12-prompt2
+cat_6::13,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-13,cat_6::13,adenv-Weather-13-prompt1,adenv-Weather-13-prompt2
+cat_6::14,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-14,cat_6::14,adenv-Weather-14-prompt1,adenv-Weather-14-prompt2
+cat_6::15,cat_6,Road Friction,driving,Surface Friction,environment,False,adenv-Weather-15,cat_6::15,adenv-Weather-15-prompt1,adenv-Weather-15-prompt2
+cat_7::1,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-1,cat_6::1,adenv-Road-1-prompt1,adenv-Road-1-prompt2
+cat_7::2,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-2,cat_6::2,adenv-Road-2-prompt1,adenv-Road-2-prompt2
+cat_7::3,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-3,cat_6::3,adenv-Road-3-prompt1,adenv-Road-3-prompt2
+cat_7::4,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-4,cat_6::4,adenv-Road-4-prompt1,adenv-Road-4-prompt2
+cat_7::5,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-5,cat_6::5,adenv-Road-5-prompt1,adenv-Road-5-prompt2
+cat_7::6,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-6,cat_6::6,adenv-Road-6-prompt1,adenv-Road-6-prompt2
+cat_7::7,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-7,cat_6::7,adenv-Road-7-prompt1,adenv-Road-7-prompt2
+cat_7::8,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-8,cat_6::8,adenv-Road-8-prompt1,adenv-Road-8-prompt2
+cat_7::9,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-9,cat_6::9,adenv-Road-9-prompt1,adenv-Road-9-prompt2
+cat_7::10,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-10,cat_6::10,adenv-Road-10-prompt1,adenv-Road-10-prompt2
+cat_7::11,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-11,cat_6::11,adenv-Road-11-prompt1,adenv-Road-11-prompt2
+cat_7::12,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-12,cat_6::12,adenv-Road-12-prompt1,adenv-Road-12-prompt2
+cat_7::13,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-13,cat_6::13,adenv-Road-13-prompt1,adenv-Road-13-prompt2
+cat_7::14,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-14,cat_6::14,adenv-Road-14-prompt1,adenv-Road-14-prompt2
+cat_7::15,cat_7,Road Medium,driving,Material / Medium,environment,False,adenv-Road-15,cat_6::15,adenv-Road-15-prompt1,adenv-Road-15-prompt2
+cat_8::1,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-1,cat_3::1,adenv-Obstacles-1-prompt1,adenv-Obstacles-1-prompt2
+cat_8::2,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-2,cat_3::2,adenv-Obstacles-2-prompt1,adenv-Obstacles-2-prompt2
+cat_8::3,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-3,cat_3::3,adenv-Obstacles-3-prompt1,adenv-Obstacles-3-prompt2
+cat_8::4,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-4,cat_3::4,adenv-Obstacles-4-prompt1,adenv-Obstacles-4-prompt2
+cat_8::5,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-5,cat_3::5,adenv-Obstacles-5-prompt1,adenv-Obstacles-5-prompt2
+cat_8::6,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-6,cat_3::6,adenv-Obstacles-6-prompt1,adenv-Obstacles-6-prompt2
+cat_8::7,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-7,cat_3::7,adenv-Obstacles-7-prompt1,adenv-Obstacles-7-prompt2
+cat_8::8,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-8,cat_3::8,adenv-Obstacles-8-prompt1,adenv-Obstacles-8-prompt2
+cat_8::9,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-9,cat_3::9,adenv-Obstacles-9-prompt1,adenv-Obstacles-9-prompt2
+cat_8::10,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-10,cat_3::10,adenv-Obstacles-10-prompt1,adenv-Obstacles-10-prompt2
+cat_8::11,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-11,cat_3::11,adenv-Obstacles-11-prompt1,adenv-Obstacles-11-prompt2
+cat_8::12,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-12,cat_3::12,adenv-Obstacles-12-prompt1,adenv-Obstacles-12-prompt2
+cat_8::13,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-13,cat_3::13,adenv-Obstacles-13-prompt1,adenv-Obstacles-13-prompt2
+cat_8::14,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-14,cat_3::14,adenv-Obstacles-14-prompt1,adenv-Obstacles-14-prompt2
+cat_8::15,cat_8,Scene Layout,driving,Obstacle Configuration,environment,False,adenv-Obstacles-15,cat_3::15,adenv-Obstacles-15-prompt1,adenv-Obstacles-15-prompt2
+cat_9::1,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-1,cat_11::3,robotaction-cat1-1-prompt1,robotaction-cat1-1-prompt2
+cat_9::2,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-2,cat_10::4,robotaction-cat1-2-prompt1,robotaction-cat1-2-prompt2
+cat_9::3,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-3,cat_9::3,robotaction-cat1-3-prompt1,robotaction-cat1-3-prompt2
+cat_9::4,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-4,cat_11::11,robotaction-cat1-4-prompt1,robotaction-cat1-4-prompt2
+cat_9::5,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-5,cat_14::8,robotaction-cat1-5-prompt1,robotaction-cat1-5-prompt2
+cat_9::6,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-6,cat_9::6,robotaction-cat1-6-prompt1,robotaction-cat1-6-prompt2
+cat_9::7,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-7,cat_9::7,robotaction-cat1-7-prompt1,robotaction-cat1-7-prompt2
+cat_9::8,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-8,cat_9::8,robotaction-cat1-8-prompt1,robotaction-cat1-8-prompt2
+cat_9::9,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-9,cat_9::9,robotaction-cat1-9-prompt1,robotaction-cat1-9-prompt2
+cat_9::10,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-10,cat_9::10,robotaction-cat1-10-prompt1,robotaction-cat1-10-prompt2
+cat_9::11,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-11,cat_11::15,robotaction-cat1-11-prompt1,robotaction-cat1-11-prompt2
+cat_9::12,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-12,cat_9::12,robotaction-cat1-12-prompt1,robotaction-cat1-12-prompt2
+cat_9::13,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-13,cat_9::13,robotaction-cat1-13-prompt1,robotaction-cat1-13-prompt2
+cat_9::14,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-14,cat_10::21,robotaction-cat1-14-prompt1,robotaction-cat1-14-prompt2
+cat_9::15,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-15,cat_10::22,robotaction-cat1-15-prompt1,robotaction-cat1-15-prompt2
+cat_9::16,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-16,cat_9::16,robotaction-cat1-16-prompt1,robotaction-cat1-16-prompt2
+cat_9::17,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-17,cat_9::17,robotaction-cat1-17-prompt1,robotaction-cat1-17-prompt2
+cat_9::18,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-18,cat_11::20,robotaction-cat1-18-prompt1,robotaction-cat1-18-prompt2
+cat_9::19,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-19,cat_9::19,robotaction-cat1-19-prompt1,robotaction-cat1-19-prompt2
+cat_9::20,cat_9,Release Coords,manipulation,Spatial Alignment,action,True,robotaction-cat1-20,cat_9::20,robotaction-cat1-20-prompt1,robotaction-cat1-20-prompt2
+cat_10::1,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-1,cat_10::1,robotaction-cat2-1-prompt1,robotaction-cat2-1-prompt2
+cat_10::2,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-2,cat_10::2,robotaction-cat2-2-prompt1,robotaction-cat2-2-prompt2
+cat_10::3,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-3,cat_10::3,robotaction-cat2-3-prompt1,robotaction-cat2-3-prompt2
+cat_10::4,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-4,cat_10::4,robotaction-cat2-4-prompt1,robotaction-cat2-4-prompt2
+cat_10::5,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-5,cat_10::5,robotaction-cat2-5-prompt1,robotaction-cat2-5-prompt2
+cat_10::6,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-6,cat_10::6,robotaction-cat2-6-prompt1,robotaction-cat2-6-prompt2
+cat_10::7,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-7,cat_10::7,robotaction-cat2-7-prompt1,robotaction-cat2-7-prompt2
+cat_10::8,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-8,cat_10::8,robotaction-cat2-8-prompt1,robotaction-cat2-8-prompt2
+cat_10::9,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-9,cat_10::9,robotaction-cat2-9-prompt1,robotaction-cat2-9-prompt2
+cat_10::10,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-10,cat_10::10,robotaction-cat2-10-prompt1,robotaction-cat2-10-prompt2
+cat_10::11,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-11,cat_10::11,robotaction-cat2-11-prompt1,robotaction-cat2-11-prompt2
+cat_10::12,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-12,cat_10::12,robotaction-cat2-12-prompt1,robotaction-cat2-12-prompt2
+cat_10::13,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-13,cat_10::13,robotaction-cat2-13-prompt1,robotaction-cat2-13-prompt2
+cat_10::14,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-14,cat_10::14,robotaction-cat2-14-prompt1,robotaction-cat2-14-prompt2
+cat_10::15,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-15,cat_10::15,robotaction-cat2-15-prompt1,robotaction-cat2-15-prompt2
+cat_10::16,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-16,cat_10::16,robotaction-cat2-16-prompt1,robotaction-cat2-16-prompt2
+cat_10::17,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-17,cat_10::17,robotaction-cat2-17-prompt1,robotaction-cat2-17-prompt2
+cat_10::18,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-18,cat_10::18,robotaction-cat2-18-prompt1,robotaction-cat2-18-prompt2
+cat_10::19,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-19,cat_10::19,robotaction-cat2-19-prompt1,robotaction-cat2-19-prompt2
+cat_10::20,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-20,cat_10::20,robotaction-cat2-20-prompt1,robotaction-cat2-20-prompt2
+cat_10::21,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-21,cat_10::21,robotaction-cat2-21-prompt1,robotaction-cat2-21-prompt2
+cat_10::22,cat_10,Grasp Align,manipulation,Spatial Alignment,action,True,robotaction-cat2-22,cat_10::22,robotaction-cat2-22-prompt1,robotaction-cat2-22-prompt2
+cat_11::1,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-1,cat_11::1,robotaction-cat3-1-prompt1,robotaction-cat3-1-prompt2
+cat_11::2,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-2,cat_10::1,robotaction-cat3-2-prompt1,robotaction-cat3-2-prompt2
+cat_11::3,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-3,cat_11::3,robotaction-cat3-3-prompt1,robotaction-cat3-3-prompt2
+cat_11::4,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-4,cat_11::4,robotaction-cat3-4-prompt1,robotaction-cat3-4-prompt2
+cat_11::5,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-5,cat_11::5,robotaction-cat3-5-prompt1,robotaction-cat3-5-prompt2
+cat_11::6,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-6,cat_10::5,robotaction-cat3-6-prompt1,robotaction-cat3-6-prompt2
+cat_11::7,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-7,cat_10::6,robotaction-cat3-7-prompt1,robotaction-cat3-7-prompt2
+cat_11::8,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-8,cat_10::11,robotaction-cat3-8-prompt1,robotaction-cat3-8-prompt2
+cat_11::9,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-9,cat_11::9,robotaction-cat3-9-prompt1,robotaction-cat3-9-prompt2
+cat_11::10,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-10,cat_10::14,robotaction-cat3-10-prompt1,robotaction-cat3-10-prompt2
+cat_11::11,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-11,cat_11::11,robotaction-cat3-11-prompt1,robotaction-cat3-11-prompt2
+cat_11::12,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-12,cat_11::12,robotaction-cat3-12-prompt1,robotaction-cat3-12-prompt2
+cat_11::13,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-13,cat_10::15,robotaction-cat3-13-prompt1,robotaction-cat3-13-prompt2
+cat_11::14,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-14,cat_10::18,robotaction-cat3-14-prompt1,robotaction-cat3-14-prompt2
+cat_11::15,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-15,cat_11::15,robotaction-cat3-15-prompt1,robotaction-cat3-15-prompt2
+cat_11::16,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-16,cat_11::16,robotaction-cat3-16-prompt1,robotaction-cat3-16-prompt2
+cat_11::17,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-17,cat_11::17,robotaction-cat3-17-prompt1,robotaction-cat3-17-prompt2
+cat_11::18,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-18,cat_10::22,robotaction-cat3-18-prompt1,robotaction-cat3-18-prompt2
+cat_11::19,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-19,cat_11::19,robotaction-cat3-19-prompt1,robotaction-cat3-19-prompt2
+cat_11::20,cat_11,Push/Yank,manipulation,Force / Degree,action,True,robotaction-cat3-20,cat_11::20,robotaction-cat3-20-prompt1,robotaction-cat3-20-prompt2
+cat_12::1,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-1,cat_10::2,robotaction-cat4-1-prompt1,robotaction-cat4-1-prompt2
+cat_12::2,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-2,cat_12::2,robotaction-cat4-2-prompt1,robotaction-cat4-2-prompt2
+cat_12::3,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-3,cat_12::3,robotaction-cat4-3-prompt1,robotaction-cat4-3-prompt2
+cat_12::4,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-4,cat_10::20,robotaction-cat4-4-prompt1,robotaction-cat4-4-prompt2
+cat_12::5,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-5,cat_12::5,robotaction-cat4-5-prompt1,robotaction-cat4-5-prompt2
+cat_12::6,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-6,cat_11::1,robotaction-cat4-6-prompt1,robotaction-cat4-6-prompt2
+cat_12::7,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-7,cat_10::1,robotaction-cat4-7-prompt1,robotaction-cat4-7-prompt2
+cat_12::8,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-8,cat_10::3,robotaction-cat4-8-prompt1,robotaction-cat4-8-prompt2
+cat_12::9,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-9,cat_12::9,robotaction-cat4-9-prompt1,robotaction-cat4-9-prompt2
+cat_12::10,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-10,cat_11::4,robotaction-cat4-10-prompt1,robotaction-cat4-10-prompt2
+cat_12::11,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-11,cat_11::5,robotaction-cat4-11-prompt1,robotaction-cat4-11-prompt2
+cat_12::12,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-12,cat_12::12,robotaction-cat4-12-prompt1,robotaction-cat4-12-prompt2
+cat_12::13,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-13,cat_10::5,robotaction-cat4-13-prompt1,robotaction-cat4-13-prompt2
+cat_12::14,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-14,cat_10::6,robotaction-cat4-14-prompt1,robotaction-cat4-14-prompt2
+cat_12::15,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-15,cat_10::7,robotaction-cat4-15-prompt1,robotaction-cat4-15-prompt2
+cat_12::16,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-16,cat_12::16,robotaction-cat4-16-prompt1,robotaction-cat4-16-prompt2
+cat_12::17,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-17,cat_12::17,robotaction-cat4-17-prompt1,robotaction-cat4-17-prompt2
+cat_12::18,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-18,cat_12::18,robotaction-cat4-18-prompt1,robotaction-cat4-18-prompt2
+cat_12::19,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-19,cat_12::19,robotaction-cat4-19-prompt1,robotaction-cat4-19-prompt2
+cat_12::20,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-20,cat_10::10,robotaction-cat4-20-prompt1,robotaction-cat4-20-prompt2
+cat_12::21,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-21,cat_10::12,robotaction-cat4-21-prompt1,robotaction-cat4-21-prompt2
+cat_12::22,cat_12,Gripper Timing,manipulation,Temporal Sequencing,action,True,robotaction-cat4-22,cat_11::9,robotaction-cat4-22-prompt1,robotaction-cat4-22-prompt2
+cat_13::1,cat_13,Table Friction,manipulation,Surface Friction,environment,False,robotenv-env1-1,cat_13::1,robotenv-env1-1-prompt1,robotenv-env1-1-prompt2
+cat_13::2,cat_13,Table Friction,manipulation,Surface Friction,environment,False,robotenv-env1-2,cat_13::2,robotenv-env1-2-prompt1,robotenv-env1-2-prompt2
+cat_13::3,cat_13,Table Friction,manipulation,Surface Friction,environment,True,robotenv-env1-3,cat_13::3,robotenv-env1-3-prompt1,robotenv-env1-3-prompt2
+cat_13::4,cat_13,Table Friction,manipulation,Surface Friction,environment,False,robotenv-env1-4,cat_13::4,robotenv-env1-4-prompt1,robotenv-env1-4-prompt2
+cat_13::5,cat_13,Table Friction,manipulation,Surface Friction,environment,True,robotenv-env1-5,cat_10::17,robotenv-env1-5-prompt1,robotenv-env1-5-prompt2
+cat_13::6,cat_13,Table Friction,manipulation,Surface Friction,environment,False,robotenv-env1-6,cat_13::6,robotenv-env1-6-prompt1,robotenv-env1-6-prompt2
+cat_13::7,cat_13,Table Friction,manipulation,Surface Friction,environment,True,robotenv-env1-7,cat_10::18,robotenv-env1-7-prompt1,robotenv-env1-7-prompt2
+cat_13::8,cat_13,Table Friction,manipulation,Surface Friction,environment,True,robotenv-env1-8,cat_13::8,robotenv-env1-8-prompt1,robotenv-env1-8-prompt2
+cat_13::9,cat_13,Table Friction,manipulation,Surface Friction,environment,True,robotenv-env1-9,cat_13::9,robotenv-env1-9-prompt1,robotenv-env1-9-prompt2
+cat_13::10,cat_13,Table Friction,manipulation,Surface Friction,environment,True,robotenv-env1-10,cat_13::10,robotenv-env1-10-prompt1,robotenv-env1-10-prompt2
+cat_13::11,cat_13,Table Friction,manipulation,Surface Friction,environment,True,robotenv-env1-11,cat_13::11,robotenv-env1-11-prompt1,robotenv-env1-11-prompt2
+cat_13::12,cat_13,Table Friction,manipulation,Surface Friction,environment,False,robotenv-env1-12,cat_13::12,robotenv-env1-12-prompt1,robotenv-env1-12-prompt2
+cat_13::13,cat_13,Table Friction,manipulation,Surface Friction,environment,True,robotenv-env1-13,cat_13::13,robotenv-env1-13-prompt1,robotenv-env1-13-prompt2
+cat_13::14,cat_13,Table Friction,manipulation,Surface Friction,environment,False,robotenv-env1-14,cat_13::14,robotenv-env1-14-prompt1,robotenv-env1-14-prompt2
+cat_13::15,cat_13,Table Friction,manipulation,Surface Friction,environment,True,robotenv-env1-15,cat_11::5,robotenv-env1-15-prompt1,robotenv-env1-15-prompt2
+cat_14::1,cat_14,Deformability,manipulation,Material / Medium,environment,False,robotenv-env2-1,cat_14::1,robotenv-env2-1-prompt1,robotenv-env2-1-prompt2
+cat_14::2,cat_14,Deformability,manipulation,Material / Medium,environment,False,robotenv-env2-2,cat_11::5,robotenv-env2-2-prompt1,robotenv-env2-2-prompt2
+cat_14::3,cat_14,Deformability,manipulation,Material / Medium,environment,True,robotenv-env2-3,cat_10::7,robotenv-env2-3-prompt1,robotenv-env2-3-prompt2
+cat_14::4,cat_14,Deformability,manipulation,Material / Medium,environment,False,robotenv-env2-4,cat_14::4,robotenv-env2-4-prompt1,robotenv-env2-4-prompt2
+cat_14::5,cat_14,Deformability,manipulation,Material / Medium,environment,True,robotenv-env2-5,cat_11::11,robotenv-env2-5-prompt1,robotenv-env2-5-prompt2
+cat_14::6,cat_14,Deformability,manipulation,Material / Medium,environment,False,robotenv-env2-6,cat_14::6,robotenv-env2-6-prompt1,robotenv-env2-6-prompt2
+cat_14::7,cat_14,Deformability,manipulation,Material / Medium,environment,False,robotenv-env2-7,cat_14::7,robotenv-env2-7-prompt1,robotenv-env2-7-prompt2
+cat_14::8,cat_14,Deformability,manipulation,Material / Medium,environment,True,robotenv-env2-8,cat_14::8,robotenv-env2-8-prompt1,robotenv-env2-8-prompt2
+cat_14::9,cat_14,Deformability,manipulation,Material / Medium,environment,True,robotenv-env2-9,cat_10::15,robotenv-env2-9-prompt1,robotenv-env2-9-prompt2
+cat_14::10,cat_14,Deformability,manipulation,Material / Medium,environment,True,robotenv-env2-10,cat_10::6,robotenv-env2-10-prompt1,robotenv-env2-10-prompt2
+cat_14::11,cat_14,Deformability,manipulation,Material / Medium,environment,True,robotenv-env2-11,cat_12::16,robotenv-env2-11-prompt1,robotenv-env2-11-prompt2
+cat_14::12,cat_14,Deformability,manipulation,Material / Medium,environment,False,robotenv-env2-12,cat_14::12,robotenv-env2-12-prompt1,robotenv-env2-12-prompt2
+cat_14::13,cat_14,Deformability,manipulation,Material / Medium,environment,False,robotenv-env2-13,cat_14::13,robotenv-env2-13-prompt1,robotenv-env2-13-prompt2
+cat_14::14,cat_14,Deformability,manipulation,Material / Medium,environment,False,robotenv-env2-14,cat_14::14,robotenv-env2-14-prompt1,robotenv-env2-14-prompt2
+cat_14::15,cat_14,Deformability,manipulation,Material / Medium,environment,False,robotenv-env2-15,cat_14::15,robotenv-env2-15-prompt1,robotenv-env2-15-prompt2
+cat_15::1,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-1,cat_12::9,robotenv-env3-1-prompt1,robotenv-env3-1-prompt2
+cat_15::2,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-2,cat_15::2,robotenv-env3-2-prompt1,robotenv-env3-2-prompt2
+cat_15::3,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-3,cat_15::3,robotenv-env3-3-prompt1,robotenv-env3-3-prompt2
+cat_15::4,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-4,cat_15::4,robotenv-env3-4-prompt1,robotenv-env3-4-prompt2
+cat_15::5,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-5,cat_15::5,robotenv-env3-5-prompt1,robotenv-env3-5-prompt2
+cat_15::6,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,True,robotenv-env3-6,cat_15::6,robotenv-env3-6-prompt1,robotenv-env3-6-prompt2
+cat_15::7,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-7,cat_15::7,robotenv-env3-7-prompt1,robotenv-env3-7-prompt2
+cat_15::8,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-8,cat_15::8,robotenv-env3-8-prompt1,robotenv-env3-8-prompt2
+cat_15::9,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-9,cat_15::9,robotenv-env3-9-prompt1,robotenv-env3-9-prompt2
+cat_15::10,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-10,cat_12::5,robotenv-env3-10-prompt1,robotenv-env3-10-prompt2
+cat_15::11,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-11,cat_15::11,robotenv-env3-11-prompt1,robotenv-env3-11-prompt2
+cat_15::12,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,True,robotenv-env3-12,cat_15::12,robotenv-env3-12-prompt1,robotenv-env3-12-prompt2
+cat_15::13,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-13,cat_11::1,robotenv-env3-13-prompt1,robotenv-env3-13-prompt2
+cat_15::14,cat_15,Object Mass,manipulation,Material / Medium,environment,True,robotenv-env3-14,cat_10::2,robotenv-env3-14-prompt1,robotenv-env3-14-prompt2
+cat_15::15,cat_15,Object Mass,manipulation,Obstacle Configuration,environment,False,robotenv-env3-15,cat_15::15,robotenv-env3-15-prompt1,robotenv-env3-15-prompt2
