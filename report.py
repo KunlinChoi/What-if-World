@@ -1,4 +1,4 @@
-"""Recompute What-If World percentages using only Python's standard library."""
+"""Show the What-If World leaderboard or summarize your own evaluations."""
 import argparse
 from collections import defaultdict
 import csv
@@ -39,7 +39,7 @@ def summarize(rows):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", nargs="+", type=Path, help="Use your judge JSONL files instead of the paper")
+    parser.add_argument("--input", nargs="+", type=Path, help="Summarize one or more judge JSONL files")
     parser.add_argument("--out", type=Path, help="Write a new CSV of full-precision pooled and per-run values")
     parser.add_argument("--group", choices=["domain", "primitive", "category", "intervention_type", "same_frame"])
     args = parser.parse_args()
@@ -69,12 +69,12 @@ def main():
         missing = {key(r) for r in load("exclusions.csv")}
         planned = {(model, run, pid) for model in overall for run in (1, 2, 3) for pid in pairs}
         if len(seen) != 8601 or len(missing) != 12 or missing & seen or missing | seen != planned:
-            raise ValueError("Paper coverage mismatch")
-        ref = load("table2.csv")
+            raise ValueError("Leaderboard coverage mismatch")
+        ref = load("leaderboard_metrics.csv")
         computed = {model: summarize(vals) for model, vals in overall.items()}
         if len(ref) != 81 or any(round(computed[r["model"]][r["metric"]], 1) != float(r["paper"]) for r in ref):
-            raise ValueError("Table 2 differs from the frozen paper")
-        print("Table 2 verified (81 cells). 8,601 scored comparisons, 12 exclusions, 3 flagged media retained.")
+            raise ValueError("Computed scores differ from the archived leaderboard metrics")
+        print("Leaderboard verified (81 metric values). 8,601 scored comparisons, 12 exclusions, 3 flagged clips retained.")
     records = []
     for (model, group, run), values in sorted(groups.items()):
         run_values = [100 * mean(v["APEO"] for v in a) for (m, g, n), a in groups.items()
